@@ -47,6 +47,8 @@ The five different actions you can take are **No-Op, Radial In, Radial Out, Prog
 The following table shows fuel costs associated with different movement actions. 
 **Movement Phase Fuel Costs**
 
+| Movement | Fuel Cost|
+| --- | --- |
 | No-Op | 0 |
 | Radial In | 10 |
 | Radial Out | 10 |
