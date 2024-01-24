@@ -81,3 +81,10 @@ The following tables show the fuel costs associated with different engagement ac
 | Shoot | 5 | Shoot | 7 |
 | Collide | 20 | Collide | 30 |
 | Guard | 5 | Guard | 10 |
+
+| Actions WITHIN a Sector | Probability of Success | Actions against an ADJACENT Sector | Probability of Success |
+| --- | --- | --- | --- |
+| No-Op | 1.0 | No-Op | 1.0 |
+| Shoot | 0.7 | Shoot | 0.3 |
+| Collide | 0.8 | Collide | 0.4 |
+| Guard | 0.9 | Guard | 0.5 |
