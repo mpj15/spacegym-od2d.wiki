@@ -32,7 +32,7 @@ The three phases are explained more in detail below.
 
 In the movement phase, you can choose to individually move each satellite, including the Seeker. You may also choose to keep a satellite where it is. Note that it is beneficial to keep your Seeker in the goal sector; see Scoring for details.  
 
-The five different actions you can take are **No-Op, Radial In, Radial Out, Prograde, and Retrograde. **
+The five different actions you can take are **No-Op, Radial In, Radial Out, Prograde, and Retrograde.**
 
 * **No-Op (NOOP)** – Short for No Operation. This keeps the satellite where it is.  
 
@@ -45,3 +45,9 @@ The five different actions you can take are **No-Op, Radial In, Radial Out, Prog
 * **Retrograde** – This moves the satellite into the previous sector in the same orbit, clockwise (down one number).  
 
 The following table shows fuel costs associated with different movement actions. 
+**Movement Phase Fuel Costs**
+| No-Op | 0 |
+| Radial In | 10 |
+| Radial Out | 10 |
+| Prograde | 5 |
+| Retrograde | 5 |
