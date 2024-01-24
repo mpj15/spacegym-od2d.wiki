@@ -55,6 +55,21 @@ The following table shows fuel costs associated with different movement actions.
 | Retrograde | 5 |
 
 <img width="200" alt="Screenshot 2024-01-24 at 10 30 23 AM" src="https://github.com/mpj15/spacegym-od2d/assets/156113082/8dce5ddc-da81-45da-908f-c1a0805e788c"> 
+
 The above image shows what your terminal will look like when you start the game and enter the first movement phase. The “Token” line shows you which satellite you are selecting a movement for. The Seeker is zero, and the Bludgers are numbers one through ten. To select an action, type the corresponding number and press enter. The game will automatically send you to the movement selection for the next satellite. Continue until you have selected a movement for all of your satellites.  
 
-There are two tables on the side of the board that tell you the current position of each satellite, along with its fuel and ammo status.  
+There are also two tables on the side of the board that tell you the current position of each satellite, along with its fuel and ammo status.  
+
+## Engagement Phase 
+
+In the engagement phase, which occurs after both players have completed their movement phase, you can act against your opponent. These actions can only be completed if you are in the same or an adjacent sector as one of your opponent's satellites. Actions directed diagonally are illegal.  
+
+The three actions you can complete are **Guard, Shoot, and Collide**. The success of these actions depends on the probabilities shown in the tables on the next page. The game processes the engagement outcomes in the following order.  
+
+* Guard – This action allows a Bludger to protect its Seeker from enemy fire. If the enemy successfully shoots at a Seeker, the Bludger protecting the Seeker is destroyed instead of the Seeker. Guarding takes fuel even if the target satellite is not attacked. Guarding, even if it is unsuccessful, moves your Bludger into the guarded square. 
+
+If multiple shots are taken at a guarded Seeker, the probability that the guard is successful is changed by (𝑝𝑟𝑜𝑏𝑎𝑏𝑖𝑙𝑖𝑡𝑦 𝑜𝑓 𝑔𝑢𝑎𝑟𝑑)∗0.5𝑛−1, where n is the number of shots taken at the Seeker. In essence, the more times the Seeker is shot at, the less likely guard will be a successful move. 
+
+* Shoot – This action uses a satellite's single ammo against an enemy satellite. If successful, the opponent satellite will be shot down, and your satellite with survive this engagement. If unsuccessful, your satellite will still lose its ammo.  
+
+* Collide – This action allows you to have one of your own satellites collide with an enemy satellite. If successful, both your satellite and the enemy satellite will be destroyed. If unsuccessful, your satellite will now be in the sector of the enemy satellite it targeted.  
