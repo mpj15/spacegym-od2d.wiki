@@ -66,10 +66,10 @@ In the engagement phase, which occurs after both players have completed their mo
 
 The three actions you can complete are **Guard, Shoot, and Collide**. The success of these actions depends on the probabilities shown in the tables on the next page. The game processes the engagement outcomes in the following order.  
 
-* Guard – This action allows a Bludger to protect its Seeker from enemy fire. If the enemy successfully shoots at a Seeker, the Bludger protecting the Seeker is destroyed instead of the Seeker. Guarding takes fuel even if the target satellite is not attacked. Guarding, even if it is unsuccessful, moves your Bludger into the guarded square. 
+* **Guard** – This action allows a Bludger to protect its Seeker from enemy fire. If the enemy successfully shoots at a Seeker, the Bludger protecting the Seeker is destroyed instead of the Seeker. Guarding takes fuel even if the target satellite is not attacked. Guarding, even if it is unsuccessful, moves your Bludger into the guarded square. 
 
 If multiple shots are taken at a guarded Seeker, the probability that the guard is successful is changed by (𝑝𝑟𝑜𝑏𝑎𝑏𝑖𝑙𝑖𝑡𝑦 𝑜𝑓 𝑔𝑢𝑎𝑟𝑑)∗0.5𝑛−1, where n is the number of shots taken at the Seeker. In essence, the more times the Seeker is shot at, the less likely guard will be a successful move. 
 
-* Shoot – This action uses a satellite's single ammo against an enemy satellite. If successful, the opponent satellite will be shot down, and your satellite with survive this engagement. If unsuccessful, your satellite will still lose its ammo.  
+* **Shoot** – This action uses a satellite's single ammo against an enemy satellite. If successful, the opponent satellite will be shot down, and your satellite with survive this engagement. If unsuccessful, your satellite will still lose its ammo.  
 
-* Collide – This action allows you to have one of your own satellites collide with an enemy satellite. If successful, both your satellite and the enemy satellite will be destroyed. If unsuccessful, your satellite will now be in the sector of the enemy satellite it targeted.  
+* **Collide** – This action allows you to have one of your own satellites collide with an enemy satellite. If successful, both your satellite and the enemy satellite will be destroyed. If unsuccessful, your satellite will now be in the sector of the enemy satellite it targeted.  
