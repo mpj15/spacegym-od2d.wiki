@@ -88,3 +88,43 @@ The following tables show the fuel costs associated with different engagement ac
 | Shoot | 0.7 | Shoot | 0.3 |
 | Collide | 0.8 | Collide | 0.4 |
 | Guard | 0.9 | Guard | 0.5 |
+
+When you start the game and enter the first engagement phase, select an action by typing the corresponding number and press enter. If you select NOOP, the game will automatically send you to the next engagement selection. For each action, the screen will look the same. For shoot or collide, enter the number of the opposing satellite you want to attack. For guard, enter the number of your own satellite that you want to protect. Press enter to save your choice, and repeat for all satellites. If you make an invalid selection (ie. an illegal move) the game will tell you and will force you to select a legal action. 
+
+Engagement outcomes are displayed both players have completed the engagement phase. As stated before, the guard outcomes are determined before the shoot outcomes, and shoot is determined before collide. For guard, if it is successful, then the guardian becomes the target and the seeker will not be hit. 
+
+## Drift Phase 
+
+The drift phase, which happens immediately after the engagement phase has been completed, the earth spins and every satellite on the board shifts one sector counterclockwise. This means that the two goal sectors for each player will always be directly across the board from one another, and satellites in different orbits will move different amounts due to varying sector size.
+
+# Scoring 
+
+Points are added to the total score for each player at the end of every turn.  
+
+The Seeker starts the game in its goal sector, and it is to your benefit to keep it there for as much of the game as possible. The seeker models a geo-satellite which must maintain a specific longitude (the longitude of the goal sector) to perform its mission. 
+
+You will receive **ten points** at the end of your turn if the Seeker is still in its goal sector. If you have moved your Seeker, but it is in an adjacent sector to the goal sector, you will receive three points. If the Seeker is in any other sector, you receive no points. The only way you can score points during the game is through the Seeker’s position. 
+
+The initial score is 200 points. Each satellite starts with fuel of 100. The total fuel of the Bludgers, 100, is divided by how many Bludgers there are, 10; these sum to 100 points. This is then added to the total fuel from the Seeker, which is also 100 points. (100+100=200) After each turn, the score is recalculated by the new fuel sum from the 11 satellites. When a satellite dies, it’s fuel is automatically decreased to 0. 
+
+Each satellite will lose one fuel per turn regardless of which movements or actions that satellite completes.   
+
+To win the game, you must have a total score of 250 points. 
+
+# Winning the Game 
+
+The game ends when one player’s Seeker is destroyed or when a Seeker completes its mission (it attains the high score of 100 points). Alternatively, it can also end when the turn limit (50) is reached. There is a draw if both players have the same number of points when fuel runs out or when both players reach 100 points at the same time.  
+
+## Strategies 
+
+### Plan Ahead 
+
+The satellites will always drift one sector counterclockwise before the end of every turn (after the movement and engagement phases). Consider where you will drift ahead of time and where you want your satellites to end up. 
+
+### Weigh Costs and Benefits 
+
+Satellites can be moved radially inward or outward. Though it costs fuel to move inward, the period of orbits closer to earth are much smaller. Therefore, it will take you less turns to move around the board. 
+
+### Protect Your Seeker 
+
+The seeker is your main asset; losing your seeker (either through running out of fuel or having it blown up) terminates the game. Avoid moving your seeker because you lose fuel in the process. With that in mind, consider keeping a few satellites in the same sector as your seeker to avoid vulnerability. 
