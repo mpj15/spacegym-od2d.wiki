@@ -128,3 +128,7 @@ Satellites can be moved radially inward or outward. Though it costs fuel to move
 ### Protect Your Seeker 
 
 The seeker is your main asset; losing your seeker (either through running out of fuel or having it blown up) terminates the game. Avoid moving your seeker because you lose fuel in the process. With that in mind, consider keeping a few satellites in the same sector as your seeker to avoid vulnerability. 
+
+# Links and References
+[OD2D Rule Book V3.pdf](https://github.com/mpj15/spacegym-od2d/files/14040706/OD2D.Rule.Book.V3.pdf)
+
