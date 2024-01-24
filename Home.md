@@ -73,3 +73,11 @@ If multiple shots are taken at a guarded Seeker, the probability that the guard 
 * **Shoot** – This action uses a satellite's single ammo against an enemy satellite. If successful, the opponent satellite will be shot down, and your satellite with survive this engagement. If unsuccessful, your satellite will still lose its ammo.  
 
 * **Collide** – This action allows you to have one of your own satellites collide with an enemy satellite. If successful, both your satellite and the enemy satellite will be destroyed. If unsuccessful, your satellite will now be in the sector of the enemy satellite it targeted.  
+
+The following tables show the fuel costs associated with different engagement actions for the same and adjacent sectors, and the probability of success of these actions, respectively.  
+
+| Actions WITHIN a Sector | Fuel Cost | Actions against an ADJACENT sector | Fuel Cost |
+| --- | --- | --- | --- |
+| Shoot | 5 | Shoot | 7 |
+| Collide | 20 | Collide | 30 |
+| Guard | 5 | Guard | 10 |
