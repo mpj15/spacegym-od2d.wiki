@@ -54,4 +54,4 @@ The following table shows fuel costs associated with different movement actions.
 | Prograde | 5 |
 | Retrograde | 5 |
 
-<img width="750" alt="Screenshot 2024-01-24 at 10 30 23 AM" src="https://github.com/mpj15/spacegym-od2d/assets/156113082/8dce5ddc-da81-45da-908f-c1a0805e788c">
+<img width="200" alt="Screenshot 2024-01-24 at 10 30 23 AM" src="https://github.com/mpj15/spacegym-od2d/assets/156113082/8dce5ddc-da81-45da-908f-c1a0805e788c">
