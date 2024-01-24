@@ -45,7 +45,6 @@ The five different actions you can take are **No-Op, Radial In, Radial Out, Prog
 * **Retrograde** – This moves the satellite into the previous sector in the same orbit, clockwise (down one number).  
 
 The following table shows fuel costs associated with different movement actions. 
-**Movement Phase Fuel Costs**
 
 | Movement | Fuel Cost|
 | --- | --- |
@@ -54,3 +53,5 @@ The following table shows fuel costs associated with different movement actions.
 | Radial Out | 10 |
 | Prograde | 5 |
 | Retrograde | 5 |
+
+<img width="750" alt="Screenshot 2024-01-24 at 10 30 23 AM" src="https://github.com/mpj15/spacegym-od2d/assets/156113082/8dce5ddc-da81-45da-908f-c1a0805e788c">
