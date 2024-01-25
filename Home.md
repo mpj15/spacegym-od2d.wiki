@@ -4,7 +4,7 @@ Welcome to the spacegym-od2d wiki!
 
 Orbit Defender 2-D (OD2D) is a two-dimensional board game style game for modeling non-cooperative satellite interactions. The game was developed originally by Massachusetts Institute of Technology Lincoln Laboratory (MITLL). The original game code can be found on GitHub here: https://github.com/mit-ll/spacegym-od2d 
 
-This game models a situation in which two opposing groups each have a geo-satellite (Seeker) that needs to complete its mission for Earth. There are also ten smaller satellites (Bludgers) that can be used to attack the opposing geo-satellite and defend their own to complete the objective of the game. 
+This game models a situation in which two opposing groups each have a geo-satellite (King) that needs to complete its mission for Earth. There are also ten smaller satellites (Pawns) that can be used to attack the opposing geo-satellite and defend their own to complete the objective of the game. 
 
 # Setup & Objective 
 
@@ -16,11 +16,11 @@ The five concentric circles represent the five different orbits. To represent th
 
 ## Tokens 
 
-The pink satellites (Beta) represent your fleet, and the blue satellites represent the opposing fleet (Alpha). The larger, square satellites represent each player’s “Seeker” (labeled 0), and the ten smaller satellites represent the “Bludgers” (labeled 1-10). Each Seeker and two of the player’s Bludgers lie within a highlighted sector at the beginning of the game. This highlighted sector we will refer to as the goal sector.  
+The pink satellites (Beta) represent your fleet, and the blue satellites represent the opposing fleet (Alpha). The larger, square satellites represent each player’s “King” (labeled 0), and the ten smaller satellites represent the “Pawns” (labeled 1-10). Each King and two of the player’s Pawns lie within a highlighted sector at the beginning of the game. This highlighted sector we will refer to as the goal sector.  
 
 ## Objective 
 
-To score the most points. Gain points by keeping your Seeker in the goal sector and use your Bludgers to attack and destroy the opponent’s satellites while defending your own before running out of fuel.  
+To score the most points. Gain points by keeping your King in the goal sector and use your Pawns to attack and destroy the opponent’s satellites while defending your own before running out of fuel.  
 
 # Game Play 
 
@@ -30,7 +30,7 @@ The three phases are explained more in detail below.
 
 ## Movement Phase 
 
-In the movement phase, you can choose to individually move each satellite, including the Seeker. You may also choose to keep a satellite where it is. Note that it is beneficial to keep your Seeker in the goal sector; see Scoring for details.  
+In the movement phase, you can choose to individually move each satellite, including the King. You may also choose to keep a satellite where it is. Note that it is beneficial to keep your King in the goal sector; see Scoring for details.  
 
 The five different actions you can take are **No-Op, Radial In, Radial Out, Prograde, and Retrograde.**
 
@@ -56,7 +56,7 @@ The following table shows fuel costs associated with different movement actions.
 
 <img width="200" alt="Screenshot 2024-01-24 at 10 30 23 AM" src="https://github.com/mpj15/spacegym-od2d/assets/156113082/8dce5ddc-da81-45da-908f-c1a0805e788c"> 
 
-The above image shows what your terminal will look like when you start the game and enter the first movement phase. The “Token” line shows you which satellite you are selecting a movement for. The Seeker is zero, and the Bludgers are numbers one through ten. To select an action, type the corresponding number and press enter. The game will automatically send you to the movement selection for the next satellite. Continue until you have selected a movement for all of your satellites.  
+The above image shows what your terminal will look like when you start the game and enter the first movement phase. The “Token” line shows you which satellite you are selecting a movement for. The King is zero, and the Pawns are numbers one through ten. To select an action, type the corresponding number and press enter. The game will automatically send you to the movement selection for the next satellite. Continue until you have selected a movement for all of your satellites.  
 
 There are also two tables on the side of the board that tell you the current position of each satellite, along with its fuel and ammo status.  
 
@@ -66,9 +66,9 @@ In the engagement phase, which occurs after both players have completed their mo
 
 The three actions you can complete are **Guard, Shoot, and Collide**. The success of these actions depends on the probabilities shown in the tables on the next page. The game processes the engagement outcomes in the following order.  
 
-* **Guard** – This action allows a Bludger to protect its Seeker from enemy fire. If the enemy successfully shoots at a Seeker, the Bludger protecting the Seeker is destroyed instead of the Seeker. Guarding takes fuel even if the target satellite is not attacked. Guarding, even if it is unsuccessful, moves your Bludger into the guarded square. 
+* **Guard** – This action allows a Pawn to protect its King from enemy fire. If the enemy successfully shoots at a King, the PAwn protecting the King is destroyed instead of the King. Guarding takes fuel even if the target satellite is not attacked. Guarding, even if it is unsuccessful, moves your Pawn into the guarded square. 
 
-If multiple shots are taken at a guarded Seeker, the probability that the guard is successful is changed by (𝑝𝑟𝑜𝑏𝑎𝑏𝑖𝑙𝑖𝑡𝑦 𝑜𝑓 𝑔𝑢𝑎𝑟𝑑)∗0.5𝑛−1, where n is the number of shots taken at the Seeker. In essence, the more times the Seeker is shot at, the less likely guard will be a successful move. 
+If multiple shots are taken at a guarded King, the probability that the guard is successful is changed by (𝑝𝑟𝑜𝑏𝑎𝑏𝑖𝑙𝑖𝑡𝑦 𝑜𝑓 𝑔𝑢𝑎𝑟𝑑)∗0.5𝑛−1, where n is the number of shots taken at the King. In essence, the more times the King is shot at, the less likely guard will be a successful move. 
 
 * **Shoot** – This action uses a satellite's single ammo against an enemy satellite. If successful, the opponent satellite will be shot down, and your satellite with survive this engagement. If unsuccessful, your satellite will still lose its ammo.  
 
@@ -91,7 +91,7 @@ The following tables show the fuel costs associated with different engagement ac
 
 When you start the game and enter the first engagement phase, select an action by typing the corresponding number and press enter. If you select NOOP, the game will automatically send you to the next engagement selection. For each action, the screen will look the same. For shoot or collide, enter the number of the opposing satellite you want to attack. For guard, enter the number of your own satellite that you want to protect. Press enter to save your choice, and repeat for all satellites. If you make an invalid selection (ie. an illegal move) the game will tell you and will force you to select a legal action. 
 
-Engagement outcomes are displayed both players have completed the engagement phase. As stated before, the guard outcomes are determined before the shoot outcomes, and shoot is determined before collide. For guard, if it is successful, then the guardian becomes the target and the seeker will not be hit. 
+Engagement outcomes are displayed both players have completed the engagement phase. As stated before, the guard outcomes are determined before the shoot outcomes, and shoot is determined before collide. For guard, if it is successful, then the guardian becomes the target and the King will not be hit. 
 
 ## Drift Phase 
 
@@ -101,11 +101,11 @@ The drift phase, which happens immediately after the engagement phase has been c
 
 Points are added to the total score for each player at the end of every turn.  
 
-The Seeker starts the game in its goal sector, and it is to your benefit to keep it there for as much of the game as possible. The seeker models a geo-satellite which must maintain a specific longitude (the longitude of the goal sector) to perform its mission. 
+The King starts the game in its goal sector, and it is to your benefit to keep it there for as much of the game as possible. The King models a geo-satellite which must maintain a specific longitude (the longitude of the goal sector) to perform its mission. 
 
-You will receive **ten points** at the end of your turn if the Seeker is still in its goal sector. If you have moved your Seeker, but it is in an adjacent sector to the goal sector, you will receive three points. If the Seeker is in any other sector, you receive no points. The only way you can score points during the game is through the Seeker’s position. 
+You will receive **ten points** at the end of your turn if the King is still in its goal sector. If you have moved your King, but it is in an adjacent sector to the goal sector, you will receive three points. If the King is in any other sector, you receive no points. The only way you can score points during the game is through the King’s position. 
 
-The initial score is 200 points. Each satellite starts with fuel of 100. The total fuel of the Bludgers, 100, is divided by how many Bludgers there are, 10; these sum to 100 points. This is then added to the total fuel from the Seeker, which is also 100 points. (100+100=200) After each turn, the score is recalculated by the new fuel sum from the 11 satellites. When a satellite dies, it’s fuel is automatically decreased to 0. 
+The initial score is 200 points. Each satellite starts with fuel of 100. The total fuel of the Pawns, 100, is divided by how many Pawns there are, 10; these sum to 100 points. This is then added to the total fuel from the King, which is also 100 points. (100+100=200) After each turn, the score is recalculated by the new fuel sum from the 11 satellites. When a satellite dies, it’s fuel is automatically decreased to 0. 
 
 Each satellite will lose one fuel per turn regardless of which movements or actions that satellite completes.   
 
@@ -113,7 +113,7 @@ To win the game, you must have a total score of 250 points.
 
 # Winning the Game 
 
-The game ends when one player’s Seeker is destroyed or when a Seeker completes its mission (it attains the high score of 100 points). Alternatively, it can also end when the turn limit (50) is reached. There is a draw if both players have the same number of points when fuel runs out or when both players reach 100 points at the same time.  
+The game ends when one player’s King is destroyed or when a King completes its mission (it attains the high score of 100 points). Alternatively, it can also end when the turn limit (50) is reached. There is a draw if both players have the same number of points when fuel runs out or when both players reach 100 points at the same time.  
 
 ## Strategies 
 
@@ -125,9 +125,9 @@ The satellites will always drift one sector counterclockwise before the end of e
 
 Satellites can be moved radially inward or outward. Though it costs fuel to move inward, the period of orbits closer to earth are much smaller. Therefore, it will take you less turns to move around the board. 
 
-### Protect Your Seeker 
+### Protect Your King 
 
-The seeker is your main asset; losing your seeker (either through running out of fuel or having it blown up) terminates the game. Avoid moving your seeker because you lose fuel in the process. With that in mind, consider keeping a few satellites in the same sector as your seeker to avoid vulnerability. 
+The King is your main asset; losing your King (either through running out of fuel or having it blown up) terminates the game. Avoid moving your King because you lose fuel in the process. With that in mind, consider keeping a few satellites in the same sector as your King to avoid vulnerability. 
 
 # Links and References
 [OD2D Rule Book V3.pdf](https://github.com/mpj15/spacegym-od2d/files/14040706/OD2D.Rule.Book.V3.pdf)
