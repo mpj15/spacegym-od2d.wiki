@@ -132,6 +132,9 @@ The seeker is your main asset; losing your seeker (either through running out of
 # Links and References
 [OD2D Rule Book V3.pdf](https://github.com/mpj15/spacegym-od2d/files/14040706/OD2D.Rule.Book.V3.pdf)
 
-[OD2D User Guide V2.pdf](https://github.com/mpj15/spacegym-od2d/files/14054689/OD2D.User.Guide.V2.pdf)
+[OD2D User Guide V3.pdf](https://github.com/mpj15/spacegym-od2d/files/14058211/OD2D.User.Guide.V3.pdf)
+
+
+
 
 
