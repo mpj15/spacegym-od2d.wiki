@@ -130,7 +130,7 @@ Satellites can be moved radially inward or outward. Though it costs fuel to move
 The King is your main asset; losing your King (either through running out of fuel or having it blown up) terminates the game. Avoid moving your King because you lose fuel in the process. With that in mind, consider keeping a few satellites in the same sector as your King to avoid vulnerability. 
 
 # Links and References
-[OD2D Rule Book V3.pdf](https://github.com/mpj15/spacegym-od2d/files/14040706/OD2D.Rule.Book.V3.pdf)
+[OD2D_Rule_Book_V4.pdf](https://github.com/mpj15/spacegym-od2d/files/14066732/OD2D_Rule_Book_V4.pdf)
 
 [OD2D User Guide V3.pdf](https://github.com/mpj15/spacegym-od2d/files/14058211/OD2D.User.Guide.V3.pdf)
 
