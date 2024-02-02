@@ -129,7 +129,8 @@ Satellites can be moved radially inward or outward. Though it costs fuel to move
 The HVA is your main asset; losing your HVA (either through running out of fuel or having it blown up) terminates the game. Avoid moving your HVA because you lose fuel in the process. With that in mind, consider keeping a few satellites in the same sector as your HVA to avoid vulnerability. 
 
 # Links and References
-[OD2D_Rule_Book_V4.pdf](https://github.com/mpj15/spacegym-od2d/files/14066732/OD2D_Rule_Book_V4.pdf)
+
+[OD2D_Rule_Book_V5.pdf](https://github.com/mpj15/spacegym-od2d/files/14144629/OD2D_Rule_Book_V5.pdf)
 
 [OD2D User Guide V3.pdf](https://github.com/mpj15/spacegym-od2d/files/14058211/OD2D.User.Guide.V3.pdf)
 
