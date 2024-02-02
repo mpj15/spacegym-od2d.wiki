@@ -4,7 +4,7 @@ Welcome to the spacegym-od2d wiki!
 
 Orbit Defender 2-D (OD2D) is a two-dimensional board game style game for modeling non-cooperative satellite interactions. The game was developed originally by Massachusetts Institute of Technology Lincoln Laboratory (MITLL). The original game code can be found on GitHub here: https://github.com/mit-ll/spacegym-od2d 
 
-This game models a situation in which two opposing groups each have a geo-satellite (King) that needs to complete its mission for Earth. There are also ten smaller satellites (Patrols) that can be used to attack the opposing geo-satellite and defend their own to complete the objective of the game. 
+This game models a situation in which two opposing groups each have a valuable but unarmed geo-satellite (High Value Asset- HVA) that needs to complete its mission for Earth. There are also ten smaller (Patrol) satellites that can be used to attack the opposing geo-satellite and defend their own to complete the objective of the game. 
 
 # Setup & Objective 
 
