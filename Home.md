@@ -54,7 +54,7 @@ The following table shows fuel costs associated with different movement actions.
 | Prograde | 5 |
 | Retrograde | 5 |
 
-<img width="200" alt="Screenshot 2024-01-24 at 10 30 23 AM" src="https://github.com/mpj15/spacegym-od2d/assets/156113082/8dce5ddc-da81-45da-908f-c1a0805e788c"> 
+![Turnphase movement](https://github.com/mpj15/spacegym-od2d/assets/156113082/5d3a64fc-f355-461b-b983-cbd1d21074d1)
 
 The above image shows what your terminal will look like when you start the game and enter the first movement phase. The “Token” line shows you which satellite you are selecting a movement for. The HVA is zero, and the Patrol satellites are numbers one through ten. To select an action, type the corresponding number and press enter. The game will automatically send you to the movement selection for the next satellite. Continue until you have selected a movement for all of your satellites.  
 
