@@ -132,7 +132,9 @@ The HVA is your main asset; losing your HVA (either through running out of fuel 
 
 [OD2D_Rule_Book_V5.pdf](https://github.com/mpj15/spacegym-od2d/files/14144800/OD2D_Rule_Book_V5.pdf)
 
-[OD2D User Guide V4.pdf](https://github.com/mpj15/spacegym-od2d/files/14144765/OD2D.User.Guide.V4.pdf)
+[OD2D User Guide V4.pdf](https://github.com/mpj15/spacegym-od2d/files/14144831/OD2D.User.Guide.V4.pdf)
+
+
 
 
 
