@@ -85,9 +85,9 @@ The following tables show the fuel costs associated with different engagement ac
 | Actions WITHIN a Sector | Probability of Success | Actions against an ADJACENT Sector | Probability of Success |
 | --- | --- | --- | --- |
 | No-Op | 1.0 | No-Op | 1.0 |
-| Shoot | 0.7 | Shoot | 0.3 |
+| Shoot | 0.8 | Shoot | 0.4 |
 | Collide | 0.8 | Collide | 0.4 |
-| Guard | 0.9 | Guard | 0.5 |
+| Guard | 0.8 | Guard | 0.4 |
 
 When you start the game and enter the first engagement phase, select an action by typing the corresponding number and press enter. If you select NOOP, the game will automatically send you to the next engagement selection. For each action, the screen will look the same. For shoot or collide, enter the number of the opposing satellite you want to attack. For guard, enter the number of your own satellite that you want to protect. Press enter to save your choice, and repeat for all satellites. If you make an invalid selection (ie. an illegal move) the game will tell you and will force you to select a legal action. 
 
