@@ -2,7 +2,7 @@
 
 Orbit Defender 2-D (OD2D) is a two-dimensional board game style environment for modeling non-cooperative satellite interactions at a high level of abstraction. The environment was developed by Massachusetts Institute of Technology Lincoln Laboratory (MITLL).
 
-King of the Hill is a symmetric game utilizing the OD2D Environment. This game models a situation in which two opposing groups each have a valuable but unarmed geo-satellite (High Value Asset- HVA) that needs to complete its mission for Earth. There are also ten smaller (Patrol) satellites that can be used to attack the opposing geo-satellite and defend their own to complete the objective of the game. 
+King of the Hill (KOTH) is a symmetric game utilizing the OD2D Environment. This game models a situation in which two opposing groups each have a valuable but unarmed geo-satellite (High Value Asset- HVA) that needs to complete its mission for Earth. There are also ten smaller (Patrol) satellites that can be used to attack the opposing geo-satellite and defend their own to complete the objective of the game. 
 
 For an asymmetric game that utilizes the OD2D environment, see GEO Patrol: https://github.com/mpj15/GEO_patrol.
 
